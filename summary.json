@@ -1,18 +1,18 @@
 {
   "app": {
-    "asset": "RogueHeroes-479411.apk",
+    "asset": "RogueHeroes-479576.apk",
     "minVersionCode": 479275,
-    "notes": "",
-    "sha256": "a12dda36077c605a9e182d88e066625b86dbfab8336e17cfd13d5b2478d9f9ab",
-    "size": 78444560,
-    "tag": "app-479411",
-    "versionCode": 479411,
-    "versionName": "build 479411"
+    "notes": "Relic changes and fixes.",
+    "sha256": "b12318a01b888e8aecc56c7892c351d9414a0ff341f7ddddf93412c6f1b018da",
+    "size": 78450888,
+    "tag": "app-479576",
+    "versionCode": 479576,
+    "versionName": "build 479576"
   },
-  "contentVersion": 11114,
+  "contentVersion": 11116,
   "manifest": {
-    "asset": "AssetPathsManifest-11114",
-    "md5": "66a7e74db52df0e1f44be98419e8543f",
+    "asset": "AssetPathsManifest-11116",
+    "md5": "30701d4204819f199ac658205008ebf3",
     "size": 1941042
   },
   "packs": {
@@ -45,9 +45,12 @@
     },
     "pack-0013.bin": {
       "size": 56537
+    },
+    "pack-0014.bin": {
+      "size": 3724061
     }
   },
-  "published": "2026-11-29T22:16:55+00:00",
+  "published": "2026-11-30T00:59:15+00:00",
   "repo": "10buttonmushrooms/rogueheroes-content",
   "schema": 1
 }
