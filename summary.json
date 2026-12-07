@@ -1,19 +1,19 @@
 {
   "app": {
-    "asset": "RogueHeroes-484715.apk",
-    "minVersionCode": 484715,
+    "asset": "RogueHeroes-489658.apk",
+    "minVersionCode": 489658,
     "notes": "",
-    "sha256": "1474ce9ccee7ba76504678dc1983dfc9705583630f3275c7ff6221ebf77b8f51",
-    "size": 79115926,
-    "tag": "app-484715",
-    "versionCode": 484715,
-    "versionName": "build 484715"
+    "sha256": "5a1250d662e2e0b92c0c828d252d329e52fe5890bcd120d5ab3cde28e89fe8ee",
+    "size": 79299602,
+    "tag": "app-489658",
+    "versionCode": 489658,
+    "versionName": "build 489658"
   },
-  "contentVersion": 11127,
+  "contentVersion": 11129,
   "manifest": {
-    "asset": "AssetPathsManifest-11127",
-    "md5": "73f967ac001b134ac7a5cb658182ea99",
-    "size": 1943849
+    "asset": "AssetPathsManifest-11129",
+    "md5": "a71f02b12bd0772dedc4af374aa35a99",
+    "size": 1945745
   },
   "packs": {
     "pack-0001.bin": {
@@ -49,11 +49,11 @@
     "pack-0016.bin": {
       "size": 3755817
     },
-    "pack-0018.bin": {
-      "size": 323067
+    "pack-0019.bin": {
+      "size": 36824863
     }
   },
-  "published": "2026-12-05T03:49:11+00:00",
+  "published": "2026-12-07T01:24:53+00:00",
   "repo": "10buttonmushrooms/rogueheroes-content",
   "schema": 1
 }
