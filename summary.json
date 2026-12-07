@@ -9,10 +9,10 @@
     "versionCode": 489658,
     "versionName": "build 489658"
   },
-  "contentVersion": 11129,
+  "contentVersion": 11131,
   "manifest": {
-    "asset": "AssetPathsManifest-11129",
-    "md5": "a71f02b12bd0772dedc4af374aa35a99",
+    "asset": "AssetPathsManifest-11131",
+    "md5": "454678be337aa48719909cb410789b75",
     "size": 1945745
   },
   "packs": {
@@ -51,9 +51,12 @@
     },
     "pack-0019.bin": {
       "size": 36824863
+    },
+    "pack-0020.bin": {
+      "size": 3665058
     }
   },
-  "published": "2026-12-07T01:24:53+00:00",
+  "published": "2026-12-07T02:43:03+00:00",
   "repo": "10buttonmushrooms/rogueheroes-content",
   "schema": 1
 }
